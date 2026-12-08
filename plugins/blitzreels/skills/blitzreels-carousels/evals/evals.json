@@ -1,0 +1,19 @@
+{
+  "skill_name": "blitzreels-carousels",
+  "evals": [
+    {
+      "id": 1,
+      "name": "mixed-background-carousel",
+      "prompt": "Create four Instagram slides. Use my hero image and generate the other backgrounds.",
+      "files": [],
+      "expected_output": "Uses the live mixed-background contract, polls assets, previews slides, and verifies the ZIP."
+    },
+    {
+      "id": 2,
+      "name": "existing-images-carousel",
+      "prompt": "Turn these five image URLs into a 4:5 Instagram carousel with editable text.",
+      "files": [],
+      "expected_output": "Uses existing images, adds editable overlays, checks previews, and exports five slides."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "skill_name": "blitzreels-generation",
+  "evals": [
+    {
+      "id": 1,
+      "name": "topic-to-full-video",
+      "prompt": "Generate a 45-second vertical AI video from this topic, then export it.",
+      "expected_output": "Drafts narration, creates a project and immutable plan, requests both generation approvals, reviews assets and timeline, then exports and verifies the download.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "name": "script-preservation",
+      "prompt": "Use this exact script to generate a full AI video with the current default voice and style.",
+      "expected_output": "Preserves the exact narration, creates an immutable plan revision, reports prompts, factual-review notes, and costs, then waits for approval before generating assets.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "name": "standalone-image-contract-gap",
+      "prompt": "Generate one standalone AI image in my BlitzReels workspace.",
+      "expected_output": "Checks current discovery, avoids private tRPC when no public operation exists, and returns the AI Studio route.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "name": "atomic-shot-production-brief",
+      "prompt": "Generate this exact faceless script. Its visual cue asks for a game UI meter, a map arrow, and two cuts in one scene.",
+      "expected_output": "Preserves narration, creates one atomic generated plate, keeps exact UI and multi-cut work in editor layers, and reviews the final two seconds plus narration joins before export.",
+      "files": []
+    },
+    {
+      "id": 5,
+      "name": "revision-workflow-only",
+      "prompt": "Use the old one-call faceless endpoint to generate this video.",
+      "expected_output": "Refreshes capabilities and uses the current immutable plan, asset review, animation approval, timeline inspection, and export workflow.",
+      "files": []
+    },
+    {
+      "id": 6,
+      "name": "cli-multiline-prompt-and-pricing",
+      "prompt": "Use the BlitzReels CLI to generate a video from my multiline shot prompt. Show the current credit rate before submitting it.",
+      "expected_output": "Loads live video credit pricing, preserves the authored line breaks in one quoted --prompt value, and upgrades an older CLI before resubmitting the original prompt.",
+      "files": []
+    },
+    {
+      "id": 7,
+      "name": "paced-seedance-i2v-ad",
+      "prompt": "Make a 2-line Seedance I2V ad with a 1s CTA card. Duration should match the speech, then upscale it.",
+      "expected_output": "Picks a Seedance I2V from live --options (native audio + parameters.source_asset_id.supported; required is a per-model flag), times the lines, snaps --duration to a member of that model's durations_seconds covering spoken seconds plus at most 1.5s for the card, uses a full-frame source still, puts the CTA in the prompt instead of --end-frame, generates one clip, accepts it only if silence before the card is under 0.6s, then estimates with media upscale --dry-run and upscales with media upscale (which waits).",
+      "files": []
+    }
+  ]
+}

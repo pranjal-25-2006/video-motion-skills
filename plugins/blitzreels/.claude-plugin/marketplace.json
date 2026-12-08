@@ -1,0 +1,22 @@
+{
+  "$schema": "https://code.claude.com/schemas/marketplace.json",
+  "name": "blitzreels",
+  "description": "AI video editing for agents: turn long videos and X sources into clips, generate videos, edit timelines, add captions, and export through BlitzReels.",
+  "owner": {
+    "name": "BlitzReels",
+    "url": "https://www.blitzreels.com"
+  },
+  "plugins": [
+    {
+      "name": "blitzreels",
+      "source": "./",
+      "description": "Skills and hosted MCP server for BlitzReels editing, generation, clipping, X-to-video workflows, and carousels.",
+      "author": {
+        "name": "BlitzReels",
+        "url": "https://www.blitzreels.com"
+      },
+      "homepage": "https://www.blitzreels.com/agents",
+      "category": "productivity"
+    }
+  ]
+}
